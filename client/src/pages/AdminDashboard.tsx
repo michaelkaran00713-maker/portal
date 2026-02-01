@@ -337,13 +337,20 @@ export default function AdminDashboard() {
           onValueChange={(v) => setLocation(v === "overview" ? "/admin" : `/admin/${v}`)}
           className="space-y-4"
         >
-          <TabsList className="bg-white border">
+          <TabsList className="bg-white border flex flex-wrap h-auto">
             <TabsTrigger value="overview" data-testid="overview-tab">Overview</TabsTrigger>
             <TabsTrigger value="students" data-testid="students-tab">Students</TabsTrigger>
             <TabsTrigger value="classes" data-testid="classes-tab">Classes</TabsTrigger>
             <TabsTrigger value="users" data-testid="users-tab">Users</TabsTrigger>
+            <TabsTrigger value="attendance" data-testid="attendance-tab">Attendance</TabsTrigger>
+            <TabsTrigger value="fees" data-testid="fees-tab">Fees</TabsTrigger>
+            <TabsTrigger value="exams" data-testid="exams-tab">Exams</TabsTrigger>
             <TabsTrigger value="notices" data-testid="notices-tab">Notices</TabsTrigger>
             <TabsTrigger value="subjects" data-testid="subjects-tab">Subjects</TabsTrigger>
+            <TabsTrigger value="library" data-testid="library-tab">Library</TabsTrigger>
+            <TabsTrigger value="transport" data-testid="transport-tab">Transport</TabsTrigger>
+            <TabsTrigger value="calendar" data-testid="calendar-tab">Calendar</TabsTrigger>
+            <TabsTrigger value="settings" data-testid="settings-tab">Settings</TabsTrigger>
           </TabsList>
 
           {/* Overview Tab */}
