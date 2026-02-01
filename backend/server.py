@@ -153,7 +153,11 @@ def trpc_batch_response(results: List[Any]):
 @app.get("/api/trpc/auth.me")
 async def auth_me(request: Request):
     user = get_current_user(request)
-    return trpc_response(user)
+    if user:
+        # Remove password from response
+        safe_user = {k: v for k, v in user.items() if k != "password"}
+        return trpc_response(safe_user)
+    return trpc_response(None)
 
 @app.post("/api/trpc/auth.login")
 async def auth_login(request: Request, response: Response):
