@@ -78,6 +78,15 @@ if (config.enableVisualEdits && babelMetadataPlugin) {
 }
 
 webpackConfig.devServer = (devServerConfig) => {
+  // Add API proxy configuration
+  devServerConfig.proxy = {
+    '/api': {
+      target: 'http://127.0.0.1:8001',
+      changeOrigin: true,
+      secure: false,
+    },
+  };
+
   // Apply visual edits dev server setup only if enabled
   if (config.enableVisualEdits && setupDevServer) {
     devServerConfig = setupDevServer(devServerConfig);
