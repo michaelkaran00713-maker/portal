@@ -741,6 +741,139 @@ export default function AdminDashboard() {
               </CardContent>
             </Card>
           </TabsContent>
+
+          {/* Attendance Tab */}
+          <TabsContent value="attendance">
+            <Card>
+              <CardHeader className="flex flex-row items-center justify-between">
+                <div>
+                  <CardTitle>Attendance Management</CardTitle>
+                  <CardDescription>Track and manage student attendance</CardDescription>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="text-center py-8 text-muted-foreground">
+                  <ClipboardCheck className="h-12 w-12 mx-auto mb-4 opacity-30" />
+                  <p>Attendance module coming soon</p>
+                  <p className="text-sm mt-2">Track daily attendance, generate reports</p>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Fees Tab */}
+          <TabsContent value="fees">
+            <Card>
+              <CardHeader className="flex flex-row items-center justify-between">
+                <div>
+                  <CardTitle>Fee Management</CardTitle>
+                  <CardDescription>Manage student fees and payments</CardDescription>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="text-center py-8 text-muted-foreground">
+                  <DollarSign className="h-12 w-12 mx-auto mb-4 opacity-30" />
+                  <p>Fee management module coming soon</p>
+                  <p className="text-sm mt-2">Track payments, generate receipts, manage fee structures</p>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Exams Tab */}
+          <TabsContent value="exams">
+            <Card>
+              <CardHeader className="flex flex-row items-center justify-between">
+                <div>
+                  <CardTitle>Examination Management</CardTitle>
+                  <CardDescription>Schedule exams and manage results</CardDescription>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="text-center py-8 text-muted-foreground">
+                  <FileText className="h-12 w-12 mx-auto mb-4 opacity-30" />
+                  <p>Exam management module coming soon</p>
+                  <p className="text-sm mt-2">Create exam schedules, enter marks, generate report cards</p>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Library Tab */}
+          <TabsContent value="library">
+            <Card>
+              <CardHeader className="flex flex-row items-center justify-between">
+                <div>
+                  <CardTitle>Library Management</CardTitle>
+                  <CardDescription>Manage books and library resources</CardDescription>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="text-center py-8 text-muted-foreground">
+                  <Library className="h-12 w-12 mx-auto mb-4 opacity-30" />
+                  <p>Library module coming soon</p>
+                  <p className="text-sm mt-2">Manage book inventory, issue/return tracking</p>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Transport Tab */}
+          <TabsContent value="transport">
+            <Card>
+              <CardHeader className="flex flex-row items-center justify-between">
+                <div>
+                  <CardTitle>Transport Management</CardTitle>
+                  <CardDescription>Manage school buses and routes</CardDescription>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="text-center py-8 text-muted-foreground">
+                  <Bus className="h-12 w-12 mx-auto mb-4 opacity-30" />
+                  <p>Transport module coming soon</p>
+                  <p className="text-sm mt-2">Manage routes, assign students, track vehicles</p>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Calendar Tab */}
+          <TabsContent value="calendar">
+            <Card>
+              <CardHeader className="flex flex-row items-center justify-between">
+                <div>
+                  <CardTitle>Academic Calendar</CardTitle>
+                  <CardDescription>View and manage school events</CardDescription>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="text-center py-8 text-muted-foreground">
+                  <Calendar className="h-12 w-12 mx-auto mb-4 opacity-30" />
+                  <p>Calendar module coming soon</p>
+                  <p className="text-sm mt-2">Plan events, holidays, and academic schedule</p>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Settings Tab */}
+          <TabsContent value="settings">
+            <Card>
+              <CardHeader className="flex flex-row items-center justify-between">
+                <div>
+                  <CardTitle>System Settings</CardTitle>
+                  <CardDescription>Configure application settings</CardDescription>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="text-center py-8 text-muted-foreground">
+                  <Settings className="h-12 w-12 mx-auto mb-4 opacity-30" />
+                  <p>Settings module coming soon</p>
+                  <p className="text-sm mt-2">School profile, academic year, system preferences</p>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
         </Tabs>
 
         {/* Add Student Dialog */}
