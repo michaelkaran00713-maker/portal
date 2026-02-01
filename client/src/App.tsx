@@ -30,6 +30,9 @@ function RedirectToDashboard({ role }: { role: string }) {
 
 function AppRouter() {
   const { user, loading } = useAuth();
+  const [location] = useLocation();
+
+  console.log("[AppRouter] loading:", loading, "user:", user?.email, "location:", location);
 
   if (loading) {
     return (
@@ -43,15 +46,25 @@ function AppRouter() {
 
   // Logged-in: dashboard routes (nested paths like /admin/students); redirect / to role base path
   if (user) {
+    console.log("[AppRouter] User logged in, rendering dashboard routes");
     return (
       <Switch>
-        <Route path="/admin/:splat*">
+        <Route path="/admin/:rest*">
           <AdminDashboard />
         </Route>
-        <Route path="/teacher/:splat*">
+        <Route path="/admin">
+          <AdminDashboard />
+        </Route>
+        <Route path="/teacher/:rest*">
           <TeacherDashboard />
         </Route>
-        <Route path="/student/:splat*">
+        <Route path="/teacher">
+          <TeacherDashboard />
+        </Route>
+        <Route path="/student/:rest*">
+          <StudentDashboard />
+        </Route>
+        <Route path="/student">
           <StudentDashboard />
         </Route>
         <Route path="/">
