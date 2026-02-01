@@ -49,6 +49,13 @@ const PATH_TO_TAB: Record<string, string> = {
   users: "users",
   notices: "notices",
   subjects: "subjects",
+  attendance: "attendance",
+  fees: "fees",
+  exams: "exams",
+  library: "library",
+  transport: "transport",
+  calendar: "calendar",
+  settings: "settings",
 };
 
 export default function AdminDashboard() {
