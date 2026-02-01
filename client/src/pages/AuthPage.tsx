@@ -36,7 +36,13 @@ export default function AuthPage() {
       setTimeout(() => window.location.href = '/', 500);
     },
     onError: (error) => {
-      toast.error(error.message || "Login failed");
+      console.error("[Login Error]", error);
+      const message = error.message || "Login failed";
+      if (message.includes("transform")) {
+        toast.error("Server communication error. Please refresh and try again.");
+      } else {
+        toast.error(message);
+      }
     },
   });
 
